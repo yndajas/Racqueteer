@@ -7,10 +7,6 @@ You can view a demo of the app over on YouTube: <a href="https://www.youtube.com
 
 [![YouTube demo](https://img.youtube.com/vi/nK35Tuxfkso/maxresdefault.jpg)](http://www.youtube.com/watch?v=nK35Tuxfkso)
 
-## Online use
-
-The app is available to use for free at <a href="http://racqueteer.yndajas.co">racqueteer.yndajas.co</a> (link will redirect to Heroku)!
-
 ## Local use
 
 You can run a copy of the app offline for local use. After cloning or downloading the repository, follow the instructions below.
